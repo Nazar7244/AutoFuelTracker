@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoFuel Tracker</string>
+    <string name="notification_channel_name">ТҚ және май ауыстыру еске салғышы</string>
+    <string name="notification_channel_desc">Көлік майын ауыстыру мерзімі туралы хабарламалар</string>
+</resources>
